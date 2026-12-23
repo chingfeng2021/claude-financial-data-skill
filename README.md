@@ -9,9 +9,15 @@ A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/o
 - **US Treasury yield curve**, spreads and inversion flags
 - BTC / ETH **options implied volatility**, **perp funding**, **event studies**, **support / resistance**, portfolio risk
 
-No API key and nothing to `pip install`: one Python file, standard library only. It works at a low daily limit without a key; set `FIREFLY_API_KEY` for more.
+No API key and nothing to `pip install`: one Python file, standard library only. It works without a key at 10 calls a day; set `FIREFLY_API_KEY` for more.
 
 ## Install
+
+```bash
+npx skills add chingfeng2021/claude-financial-data-skill
+```
+
+That works for Claude Code, Cursor, Codex, Cline and the other agents the [skills CLI](https://www.skills.sh/chingfeng2021/claude-financial-data-skill/firefly-financial-data) supports. Or without Node:
 
 ```bash
 git clone https://github.com/chingfeng2021/claude-financial-data-skill ~/.claude/skills/firefly-financial-data
