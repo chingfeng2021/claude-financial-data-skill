@@ -1,0 +1,10 @@
+{
+  "name": "firefly-financial-data",
+  "version": "1.0.0",
+  "description": "Financial data with no API key: point-in-time company financials (no look-ahead bias), SEC Form 4 insider trades, 13F holdings, SEC filings search, CFTC COT positioning and the US Treasury yield curve. One skill plus a remote MCP server.",
+  "author": { "name": "Firefly", "url": "https://fireflyai.xyz/en.html" },
+  "homepage": "https://fireflyai.xyz/guides/claude-connector.html",
+  "repository": "https://github.com/chingfeng2021/claude-financial-data-skill",
+  "license": "MIT",
+  "keywords": ["finance", "sec", "edgar", "insider-trading", "form-4", "13f", "cot-report", "yield-curve", "backtesting", "mcp"]
+}
