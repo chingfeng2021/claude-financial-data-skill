@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "firefly-financial-data": {
+      "type": "http",
+      "url": "https://fireflyai.xyz/mcp/claude"
+    }
+  }
+}
